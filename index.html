@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#080b11" />
+    <link rel="icon" href="data:," />
+    <title>大肚肚生日快乐 · 宇宙无敌大肥沈芯猪肚船</title>
+    <script type="module" crossorigin src="./assets/index-DAqZ2_-5.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-DJlHY1G8.js">
+    <link rel="modulepreload" crossorigin href="./assets/spark-jZouH8Q9.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BS2FQQLI.css">
+  </head>
+  <body>
+    <svg width="0" height="0" aria-hidden="true">
+      <symbol id="orbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/>
+        <path d="M10.4 21.87a10 10 0 0 0 11.47-11.47M2.13 13.6A10 10 0 0 1 13.6 2.13M6.5 17.5l3.4-3.4m4.2-4.2 3.4-3.4"/>
+      </symbol>
+    </svg>
+    <main id="experience" data-stage="intro">
+      <div id="viewport"></div>
+      <div class="vignette" aria-hidden="true"></div>
+      <div id="safe" class="safe-frame" hidden aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div id="crosshair" hidden aria-hidden="true"></div>
+      <div id="interaction-prompt" aria-hidden="true"><span>点击</span><i>·</i><span id="interaction-action"></span></div>
+      <div id="notice" role="status" hidden></div>
+      <header class="masthead hud">
+        <div class="identity"><svg><use href="#orbit"/></svg>宇宙无敌大肥沈芯猪肚船</div>
+        <div id="progress" aria-live="polite"><span>已收礼物</span><b id="count">0</b> / 4
+          <div class="pips"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <details class="toolbar"><summary>拍摄工具</summary>
+          <button id="director" title="播放 22 秒自动导演演示" aria-pressed="false">
+            <span>9:16 导演演示</span>
+          </button>
+          <button id="director-wide" title="播放 24 秒宽银幕导演演示" aria-pressed="false">
+            <span>16:9 导演演示</span>
+          </button>
+          <button id="frame" title="切换全画幅、9:16、16:9 安全框" aria-label="安全框 · 全画幅" aria-pressed="false">
+            <span class="frame-icon" aria-hidden="true"></span><span id="frame-label">全画幅</span>
+          </button>
+        </details>
+          <button id="roam" title="沉浸漫游 (F)，Esc 退出" aria-pressed="false">
+            <span>漫游</span><kbd>F</kbd>
+          </button>
+      </header>
+      <footer class="console hud">
+        <div class="status">
+          <span class="status-dot"></span><span id="status" aria-live="polite">生日舱</span
+          ><span class="status-divider"></span><span id="hint">点选舱内物件</span>
+        </div>
+        <div class="actions" aria-label="飞船控制">
+          <button id="gift" title="拆礼盒 (Space)">
+            <span class="gift-icon" aria-hidden="true"></span><span>拆礼盒</span><kbd>Space</kbd>
+          </button>
+          <button id="gravity" title="失重模式 (G)" aria-pressed="false">
+            <span>失重</span><kbd>G</kbd>
+          </button>
+          <button id="voyage" title="穿窗 (V)" aria-pressed="false">
+            <span class="window-icon" aria-hidden="true"></span><span id="voyage-label">穿窗</span><kbd>V</kbd>
+          </button>
+          <button id="wire" title="工程视图 (E)" aria-pressed="false">
+            <span>工程</span><kbd>E</kbd>
+          </button>
+          <button id="hide" title="隐藏界面 (H)" aria-label="隐藏界面">
+            <span class="eye-icon" aria-hidden="true"></span><kbd>H</kbd>
+          </button>
+        </div>
+        <progress id="timeline" max="22" value="0" hidden aria-label="导演演示进度"></progress>
+      </footer>
+      <button id="restore" aria-label="恢复界面" title="恢复界面 (H)" hidden></button>
+      <section id="intro">
+        <div class="invitation">
+          <div class="identity"><svg><use href="#orbit"/></svg>宇宙无敌大肥沈芯猪肚船</div>
+          <h1>大肚肚生日快乐</h1>
+          <p>沈芯，今晚的星空只为你亮起。</p>
+          <button class="primary" id="enter" disabled>正在准备登船</button>
+        </div>
+      </section>
+      <div id="shade"></div>
+      <section class="paper" id="gift-card" hidden>
+        <div class="stamp" id="number"></div>
+        <h2 id="name"></h2><p id="message"></p>
+        <button class="primary" id="take">收下礼物</button>
+      </section>
+      <button class="primary" id="blow" hidden>大肚肚，吹蜡烛吧</button>
+      <section class="paper" id="letter" hidden>
+        <div id="photo"></div>
+        <h2 id="salutation"></h2><p id="body"></p>
+        <div id="signature"></div>
+        <button class="primary" id="continue">继续逛逛</button>
+      </section>
+      <button class="primary" id="replay" hidden>再看一次烟花</button>
+      <div id="loading" role="alert" hidden></div>
+    </main>
+  </body>
+</html>
